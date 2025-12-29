@@ -1,0 +1,69 @@
+# =========================
+# Python / Django
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+env/
+venv/
+.venv/
+
+# Django secrets
+.env
+.env.*
+*.env
+
+# Database
+db.sqlite3
+*.sqlite3
+
+# Django media & static
+media/
+staticfiles/
+static_root/
+
+# Migrations cache
+*/migrations/__pycache__/
+
+# Django logs
+*.log
+
+# =========================
+# OS & Editor
+# =========================
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# =========================
+# Node / React (optional)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build files
+build/
+dist/
+
+# =========================
+# Testing & Coverage
+# =========================
+htmlcov/
+.coverage
+.pytest_cache/
+
+# =========================
+# Celery / Redis (if used)
+# =========================
+celerybeat-schedule
+redis.dump
