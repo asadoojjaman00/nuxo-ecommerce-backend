@@ -38,8 +38,10 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
 
+    'rest_framework',
     'accounts',
-    
+    'common',
+    'drf_spectacular',
 ]
 
 MIDDLEWARE = [
@@ -127,3 +129,34 @@ STATIC_URL = 'static/'
 # =================================
 
 AUTH_USER_MODEL = 'accounts.User'
+
+
+
+# api docs
+
+SHOW_API_DOCS = DEBUG
+
+REST_FRAMEWORK = {
+    'DEFAULT_SCHEMA_CLASS': 'drf_spectacular.openapi.AutoSchema',
+
+    'DEFAULT_AUTHENTICATION_CLASSES': (
+        'rest_framework.authentication.SessionAuthentication',
+        'rest_framework.authentication.TokenAuthentication',
+    ),
+}
+
+SPECTACULAR_SETTINGS = {
+    'TITLE': 'Nuxo E-Commerce API',
+    'DESCRIPTION': 'Professional REST API documentation for E-Commerce platform',
+    'VERSION': '1.0.0',
+    'SERVE_INCLUDE_SCHEMA': False,
+
+    'CONTACT': {
+        'name': 'Asadoojjaman | Backend Developer',
+        'email': 'asadoojjaman00@gmail.com',
+    },
+
+    'LICENSE': {
+        'name': 'MIT License',
+    },
+}
